@@ -1,5 +1,14 @@
 # BillProof — Drexathon 2026, Track 1, Apex Predator: Drex vs. the Giants
 
+> **Finalist (one of 17 teams), Nace AI Drexathon 2026.** Built by Gitika Rath and Aldridge Fonseca.
+>
+> **In one line:** BillProof reads a medical bill or a prior-authorization packet, cites the page behind every
+> extracted field, asks a decision model typed yes/no questions, and keeps every dollar amount and published
+> rule in code. Prior authorization: 100.0% on 370 cases against 95.7% for Qwen3.8-Max, 60x cheaper and 17x
+> faster.
+>
+> **Tech stack:** Python, FastAPI, Pydantic, Nace Drex and Document Intelligence, DeepInfra, Pytest.
+
 **Status: archived.** This was an entry for Drexathon 2026 (Nace AI), finished 2026-11-14. The repository is archived and is not developed further. The results below are the recorded runs from that build.
 
 The yes/no judgment in a bill audit, a prior-authorization checklist, or an appeal is usually given to a frontier model. Here those questions go to Drex, dollars and published rules stay in code, and the result is measured against Qwen3.8-Max on DeepInfra. Track 1 asks whether Drex can take those frontier-model decisions and be faster, cheaper, or more accurate. The lines below are that comparison against Qwen3.8-Max on DeepInfra.
